@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "nextjs",
+      "title": "Next.js Boilerplate",
+      "description": "Get started with Next.js and React in seconds.",
+      "framework": "nextjs",
+      "path": "examples/nextjs",
+      "tags": ["react", "typescript", "server"],
+      "preview": "previews/nextjs.jpg"
+    },
+    {
+      "id": "astro",
+      "title": "Astro Starter",
+      "description": "A fast, content-focused site with Astro.",
+      "framework": "astro",
+      "path": "examples/astro",
+      "tags": ["astro", "static"],
+      "preview": "previews/astro.jpg"
+    },
+    {
+      "id": "vite",
+      "title": "Vite + Vue",
+      "description": "A Vue 3 single-page app built with Vite.",
+      "framework": "vite",
+      "path": "examples/vite",
+      "tags": ["vue", "spa", "static"],
+      "preview": "previews/vite.jpg"
+    }
+  ]
+}
