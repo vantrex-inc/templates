@@ -1,0 +1,291 @@
+#root {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 7.2%;
+}
+
+.topbar {
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #deded7;
+}
+
+.wordmark {
+  color: #202b25;
+  font-size: 1.4rem;
+  font-weight: 750;
+  letter-spacing: -0.08em;
+}
+
+.wordmark span {
+  font-size: 0.62rem;
+  vertical-align: top;
+  margin-left: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 3.2vw, 48px);
+  font-size: 0.82rem;
+}
+
+.nav-links a,
+.project-art,
+footer a {
+  text-decoration: none;
+}
+
+.contact-link span {
+  color: #68806c;
+  margin-left: 4px;
+}
+
+.intro {
+  padding: clamp(78px, 12vw, 166px) 0 98px;
+}
+
+.eyebrow,
+.section-heading span,
+.project-number,
+.project-caption p,
+.copyright {
+  color: #6e746d;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 32px;
+}
+
+.availability-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #7a9d77;
+}
+
+h1 {
+  color: #202b25;
+  font-size: clamp(4.5rem, 11vw, 10rem);
+  letter-spacing: -0.095em;
+  line-height: 0.84;
+  margin: 0;
+  font-weight: 500;
+}
+
+h1 em {
+  color: #82927d;
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.intro-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 48px;
+}
+
+.intro-bottom p {
+  max-width: 360px;
+  line-height: 1.65;
+  color: #5e665f;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.round-link {
+  width: 48px;
+  height: 48px;
+  border: 1px solid #c9cec7;
+  border-radius: 50%;
+  color: #28352c;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #deded7;
+  padding-bottom: 14px;
+}
+
+.section-heading h2 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+  row-gap: 42px;
+  padding-top: 22px;
+}
+
+.project:nth-child(3) {
+  grid-column: 1 / -1;
+}
+
+.project-art {
+  min-height: clamp(220px, 35vw, 470px);
+  display: flex;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: filter 180ms ease;
+}
+
+.project-art:hover {
+  filter: saturate(0.82);
+}
+
+.project-art.cream {
+  color: #354638;
+  background: #e6e2d4;
+}
+
+.project-art.peach {
+  color: #773c2f;
+  background: #e9c7b5;
+}
+
+.project-art.blue {
+  color: #263d4c;
+  background: #c6d5d9;
+  min-height: clamp(240px, 31vw, 390px);
+}
+
+.project-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  color: currentColor;
+  opacity: 0.7;
+}
+
+.project-mark {
+  font-family: Georgia, serif;
+  font-size: clamp(5rem, 14vw, 12rem);
+  letter-spacing: -0.12em;
+}
+
+.project-arrow {
+  position: absolute;
+  right: 18px;
+  bottom: 14px;
+  font-size: 1.3rem;
+}
+
+.project-caption {
+  padding: 14px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.project-caption h3,
+.project-caption p {
+  margin: 0;
+}
+
+.project-caption h3 {
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+footer {
+  margin-top: 100px;
+  padding: 24px 0 32px;
+  border-top: 1px solid #deded7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  color: #6e746d;
+  font-size: 0.76rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer a {
+  color: #202b25;
+}
+
+footer a span {
+  color: #68806c;
+}
+
+@media (max-width: 640px) {
+  #root {
+    padding: 0 6%;
+  }
+
+  .topbar {
+    height: 72px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    font-size: 0.72rem;
+  }
+
+  .intro {
+    padding: 88px 0 70px;
+  }
+
+  .intro-bottom {
+    gap: 20px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    row-gap: 28px;
+  }
+
+  .project:nth-child(3) {
+    grid-column: auto;
+  }
+
+  .project-art,
+  .project-art.blue {
+    min-height: 65vw;
+  }
+
+  .project-caption {
+    align-items: start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  footer {
+    align-items: start;
+    flex-direction: column;
+    margin-top: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

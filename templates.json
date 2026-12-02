@@ -27,6 +27,57 @@
       "path": "examples/vite",
       "tags": ["vue", "spa", "static"],
       "preview": "previews/vite.jpg"
+    },
+    {
+      "id": "react",
+      "title": "React Starter",
+      "description": "A responsive creative portfolio built with React and Vite.",
+      "framework": "vite",
+      "path": "examples/react",
+      "tags": ["react", "typescript", "spa"]
+    },
+    {
+      "id": "svelte",
+      "title": "Svelte Starter",
+      "description": "A bright, responsive storefront built with Svelte and Vite.",
+      "framework": "vite",
+      "path": "examples/svelte",
+      "tags": ["svelte", "typescript", "spa"]
+    },
+    {
+      "id": "preact",
+      "title": "Preact Starter",
+      "description": "A lightweight project dashboard built with Preact and Vite.",
+      "framework": "vite",
+      "path": "examples/preact",
+      "tags": ["preact", "typescript", "spa"]
+    },
+    {
+      "id": "saas-nextjs",
+      "title": "Planwise SaaS",
+      "description": "A polished project-planning SaaS landing page with an App Router setup.",
+      "framework": "nextjs",
+      "path": "examples/saas-nextjs",
+      "tags": ["saas", "nextjs", "typescript"],
+      "preview": "previews/planwise.jpg"
+    },
+    {
+      "id": "saas-vite",
+      "title": "Metricly SaaS",
+      "description": "An interactive analytics SaaS landing page built with React and Vite.",
+      "framework": "vite",
+      "path": "examples/saas-vite",
+      "tags": ["saas", "react", "vite"],
+      "preview": "previews/metricly.jpg"
+    },
+    {
+      "id": "saas-static",
+      "title": "Relay SaaS",
+      "description": "A responsive customer-support SaaS landing page using plain HTML, CSS, and JavaScript.",
+      "framework": "static",
+      "path": "examples/saas-static",
+      "tags": ["saas", "html", "css", "javascript"],
+      "preview": "previews/relay.jpg"
     }
   ]
 }

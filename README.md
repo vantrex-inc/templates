@@ -9,6 +9,12 @@ Starter projects for [Vantrex](https://vantrex.cloud). On **New project**, pick 
 | Next.js Boilerplate | [`examples/nextjs`](examples/nextjs) | Next.js (App Router) |
 | Astro Starter | [`examples/astro`](examples/astro) | Astro |
 | Vite + Vue | [`examples/vite`](examples/vite) | Vite, Vue 3 |
+| React Starter | [`examples/react`](examples/react) | React, Vite |
+| Svelte Starter | [`examples/svelte`](examples/svelte) | Svelte, Vite |
+| Preact Starter | [`examples/preact`](examples/preact) | Preact, Vite |
+| Planwise SaaS | [`examples/saas-nextjs`](examples/saas-nextjs) | Next.js |
+| Metricly SaaS | [`examples/saas-vite`](examples/saas-vite) | React, Vite |
+| Relay SaaS | [`examples/saas-static`](examples/saas-static) | HTML, CSS, JavaScript |
 
 Each template is a complete project on its own: copy the folder and it builds.
 
